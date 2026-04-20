@@ -2,6 +2,8 @@
 
 基于 React + TypeScript + Vite 的现代前端基础框架，符合 CI/CD 流水线标准。
 
+> 💡 **我最帅**
+
 ## 技术栈
 
 - **React 18** - 渐进式 UI 库
